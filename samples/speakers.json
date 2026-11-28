@@ -1,0 +1,52 @@
+[
+  {
+    "id": "SP-1",
+    "revision": 1,
+    "session": "S-11",
+    "subject": "患者甲",
+    "range": [
+      0,
+      1800
+    ]
+  },
+  {
+    "id": "SP-2",
+    "revision": 1,
+    "session": "S-11",
+    "subject": "陪同人乙",
+    "range": [
+      900,
+      1300
+    ]
+  },
+  {
+    "id": "SP-3",
+    "revision": 1,
+    "session": "S-11",
+    "subject": "患者丙",
+    "range": [
+      1800,
+      2200
+    ]
+  },
+  {
+    "id": "SP-3",
+    "revision": 2,
+    "session": "S-11",
+    "subject": "患者丙",
+    "range": [
+      1600,
+      2200
+    ]
+  },
+  {
+    "id": "SP-4",
+    "revision": 1,
+    "session": "S-11",
+    "subject": "说明人员",
+    "range": [
+      2200,
+      2500
+    ]
+  }
+]

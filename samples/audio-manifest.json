@@ -1,0 +1,16 @@
+[
+  {
+    "session": "S-11",
+    "path": "sound-a.wav",
+    "startMs": 0,
+    "durationMs": 1600,
+    "sha256": "02554375ef0a5bd9483ff1acc214d4f0d06d0801f515dba3916d5fc4294dd9da"
+  },
+  {
+    "session": "S-11",
+    "path": "sound-b.wav",
+    "startMs": 1250,
+    "durationMs": 1250,
+    "sha256": "29b7d50e59ec78478fd58b9abbb09fe8bbefac878018422b665677e724fe80fa"
+  }
+]

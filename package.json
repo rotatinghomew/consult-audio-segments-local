@@ -1,0 +1,13 @@
+{
+  "name": "consult-audio-segments",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "22.23.4"
+  },
+  "scripts": {
+    "samples": "node scripts/inspect-samples.mjs",
+    "test": "node --test"
+  }
+}
